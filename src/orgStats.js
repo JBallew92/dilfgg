@@ -1,9 +1,9 @@
 export const list = [
     {
-        "Games Played": 96,
-        "Total Players": 36,
-        "Total Score": 134954,
+        "Games Played": 97,
+        "Total Players": 37,
+        "Total Score": 137027,
         "Nations": 2,
-        "Winners": 12
+        "Winners": 13
     }
 ];
