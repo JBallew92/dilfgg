@@ -1036,6 +1036,21 @@ export const list = [
     },
     {
         "Fiscal Year": 2026,
+        "Player": "Ethan Merrow",
+        "win_pct": 0.0,
+        "min_half_time_score": 229,
+        "min_2nd_half_score": 149,
+        "min_total_score": 378,
+        "avg_total_score": 378,
+        "games_played": 1,
+        "nation": "United States",
+        "watermark": "USA",
+        "first": 0,
+        "second": 0,
+        "third": 1
+    },
+    {
+        "Fiscal Year": 2026,
         "Player": "Remy Ballew",
         "win_pct": 0.0,
         "min_half_time_score": 60,
@@ -1152,21 +1167,6 @@ export const list = [
         "watermark": "AUT",
         "first": 0,
         "second": 1,
-        "third": 1
-    },
-    {
-        "Fiscal Year": 2026,
-        "Player": "Ethan Merrow",
-        "win_pct": 0.0,
-        "min_half_time_score": 229,
-        "min_2nd_half_score": 149,
-        "min_total_score": 378,
-        "avg_total_score": 378,
-        "games_played": 1,
-        "nation": null,
-        "watermark": null,
-        "first": 0,
-        "second": 0,
         "third": 1
     }
 ];
