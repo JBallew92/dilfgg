@@ -45,7 +45,8 @@ function Move({ move }) {
 }
 
 function NationTag({ nation }) {
-  if (nation === 'United States') return null;
+  // No tag for US players, or for new players whose profile has no nation yet.
+  if (!nation || nation === 'United States') return null;
   return <span className="nation-tag" title={nation}>{NATION_CODES[nation] || nation.slice(0, 3).toUpperCase()}</span>;
 }
 
