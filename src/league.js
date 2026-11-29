@@ -58,7 +58,7 @@ function allTimeRows() {
     t.min_half_time_score = Math.min(t.min_half_time_score, p.min_half_time_score);
     if (p.year > t.year) {
       t.year = p.year;
-      t.nation = p.nation;
+      t.nation = p.nation ?? t.nation;
       t.watermark = p.watermark;
     }
     byName.set(p.name, t);
@@ -117,7 +117,7 @@ export const seasonSummaries = (() => {
     const regulars = rows.filter((p) => p.games_played >= MIN_GAMES_FOR_WIN_PCT);
     const topWin = (regulars.length ? regulars : rows).reduce((a, b) =>
       b.win_pct > a.win_pct || (b.win_pct === a.win_pct && b.games_played > a.games_played) ? b : a);
-    const nations = new Set(rows.map((p) => p.nation));
+    const nations = new Set(rows.map((p) => p.nation).filter(Boolean));
     const newNation = i > 0 && [...nations].some((n) => !seen.has(n));
     nations.forEach((n) => seen.add(n));
     let milestone = '';

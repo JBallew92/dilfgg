@@ -19,7 +19,7 @@ function getFlagImage(player) {
     return (
       process.env.PUBLIC_URL +
       '/images/assets/' +
-      player.nation +
+      (player.nation || 'unknown_flag') +
        '.png'
     );
 }
@@ -81,7 +81,7 @@ export default function PlayerCard({ player }) {
           <Image
             className="flag"
             src={getFlagImage(player)}
-            alt={player.nation}
+            alt={player.nation || 'Nation unknown'}
             loading="lazy"
             onError={(e) => { e.currentTarget.src = process.env.PUBLIC_URL + '/images/assets/unknown_flag.png';}}
             />
