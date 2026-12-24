@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import PlayerCard from '../components/PlayerCard';
 import CardCarousel from '../components/CardCarousel';
 import { org, topOfTable, currentSeason } from '../league';
+import { APP_STORE_URL, ANDROID_TESTERS_URL, NEW_TAB, NewTab } from '../links';
 
 const IMG = process.env.PUBLIC_URL + '/images';
 
@@ -133,7 +134,10 @@ export default function Home() {
             <li>Tutorial led by Henrietta</li>
             <li>Fun farm theme with music and 15 pals</li>
           </ul>
-          <span className="coming-soon">Coming soon</span>
+          <div className="app-links">
+            <a className="btn-gold" href={APP_STORE_URL} {...NEW_TAB}>Download on the App Store <NewTab /></a>
+            <a className="btn-outline-gold" href={ANDROID_TESTERS_URL} {...NEW_TAB}>Join the Android Alpha <NewTab /></a>
+          </div>
         </div>
       </section>
     </>
