@@ -539,6 +539,43 @@ body {
   flex-wrap: wrap;
   gap: 12px;
 }
+.store-badge {
+  display: inline-flex;
+  height: 54px;
+  border-radius: 9px;
+}
+.store-badge img {
+  height: 54px;
+  width: auto;
+  display: block;
+}
+/* Built to match Apple's black badge: Google's Play badge may only link to a Play listing. */
+.site .android-badge {
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px 0 12px;
+  background: #000;
+  border: 1.2px solid #a6a6a6;
+  color: #fff;
+  text-decoration: none;
+}
+.android-head {
+  width: 30px;
+  height: 18px;
+}
+.android-badge .badge-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.2px;
+}
+.android-badge small {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
 
 /* Page heading (Standings, History) */
 .page-title {
