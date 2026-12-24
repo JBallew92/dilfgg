@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import PlayerCard from '../components/PlayerCard';
 import CardCarousel from '../components/CardCarousel';
 import { org, topOfTable, currentSeason } from '../league';
+import { APP_STORE_URL, ANDROID_TESTERS_URL, NEW_TAB } from '../links';
 
 const IMG = process.env.PUBLIC_URL + '/images';
 
@@ -133,7 +134,22 @@ export default function Home() {
             <li>Tutorial led by Henrietta</li>
             <li>Fun farm theme with music and 15 pals</li>
           </ul>
-          <span className="coming-soon">Coming soon</span>
+          <div className="app-links">
+            <a className="store-badge" href={APP_STORE_URL} {...NEW_TAB}>
+              <img src={`${IMG}/assets/app-store-badge.svg`} alt="Download on the App Store" width="162" height="54" />
+              <span className="visually-hidden"> (opens in a new tab)</span>
+            </a>
+            <a className="store-badge android-badge" href={ANDROID_TESTERS_URL} {...NEW_TAB}>
+              <svg className="android-head" viewBox="0 0 24 14" aria-hidden="true">
+                <path fill="#3DDC84" d="M17.6 4.5l1.9-3.3a.4.4 0 0 0-.7-.4l-1.9 3.3A11.6 11.6 0 0 0 12 3c-1.8 0-3.4.4-4.9 1.1L5.2.8a.4.4 0 0 0-.7.4l1.9 3.3A11.2 11.2 0 0 0 .6 13.6h22.8a11.2 11.2 0 0 0-5.8-9.1zM7 10.6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" />
+              </svg>
+              <span className="badge-text">
+                <small>Android Alpha</small>
+                Join the Testers
+              </span>
+              <span className="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </section>
     </>

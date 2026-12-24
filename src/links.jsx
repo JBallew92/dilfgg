@@ -9,6 +9,11 @@ export const PHOTO_FORM_URL =
 // Empty until it is deployed; the page then points players to the Google Form.
 export const SCAN_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxUMjU8i0akdHVLvn4Lr6Xu4dh-uh8t7xY6HIKqN6oGIFzqUmbiDlbIT-W49uyGs2pG/exec';
 
+// Chickenfoot Dominoes app. Android is in closed testing: joining the Google Group
+// gives testers access on Google Play.
+export const APP_STORE_URL = 'https://apps.apple.com/us/app/chickenfoot-dominoes/id6823343401';
+export const ANDROID_TESTERS_URL = 'https://groups.google.com/g/chickenfoot-android-testers';
+
 export const NEW_TAB = { target: '_blank', rel: 'noopener noreferrer' };
 
 // The arrow shown after links that open a new tab, with the same warning
