@@ -127,9 +127,9 @@ export const seasonSummaries = (() => {
     nations.forEach((n) => seen.add(n));
     const milestones = [];
     const inProgress = year === currentSeason && year === seasonOf(new Date());
-    if (i === 0) milestones.push('League founded');
-    else if (inProgress) milestones.push('In progress');
-    else if (newNation) milestones.push('Goes international');
+    if (i === 0) milestones.push('League Founded');
+    else if (inProgress) milestones.push('In Progress');
+    else if (newNation) milestones.push('Goes International');
     if (EVENTS[year]) milestones.push(EVENTS[year]);
     return {
       year,
