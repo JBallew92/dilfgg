@@ -38,7 +38,7 @@ test('standings page lists players', () => {
 test('history page shows every season', () => {
   renderAt('/History', <History />);
   expect(screen.getByText('Season by Season')).toBeInTheDocument();
-  expect(screen.getByText('League founded')).toBeInTheDocument();
+  expect(screen.getByText('League Founded')).toBeInTheDocument();
   expect(screen.getAllByText('Best win %').length).toBeGreaterThan(0);
 });
 

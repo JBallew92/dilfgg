@@ -944,6 +944,7 @@ body {
   background: #a9b8f0;
   border-radius: 4px;
   padding: 3px 8px;
+  margin-right: 6px;
 }
 /* Champion card and recap, spread evenly across the row */
 .season-body {

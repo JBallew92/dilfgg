@@ -105,6 +105,11 @@ export const topOfTable = standingsFor(currentSeason).sort(byBelts);
 // Fewest games a player needs in a season to count for Best win %.
 const MIN_GAMES_FOR_WIN_PCT = 3;
 
+// Fixed History page milestones that can't be worked out from the stats.
+const EVENTS = {
+  2026: 'App Released',
+};
+
 // One summary per season for the History page, oldest first.
 export const seasonSummaries = (() => {
   const seen = new Set();
@@ -120,11 +125,12 @@ export const seasonSummaries = (() => {
     const nations = new Set(rows.map((p) => p.nation).filter(Boolean));
     const newNation = i > 0 && [...nations].some((n) => !seen.has(n));
     nations.forEach((n) => seen.add(n));
-    let milestone = '';
+    const milestones = [];
     const inProgress = year === currentSeason && year === seasonOf(new Date());
-    if (i === 0) milestone = 'League founded';
-    else if (inProgress) milestone = 'In progress';
-    else if (newNation) milestone = 'Goes international';
+    if (i === 0) milestones.push('League Founded');
+    else if (inProgress) milestones.push('In Progress');
+    else if (newNation) milestones.push('Goes International');
+    if (EVENTS[year]) milestones.push(EVENTS[year]);
     return {
       year,
       leader: leader.name,
@@ -140,7 +146,7 @@ export const seasonSummaries = (() => {
       bestHalfBy: bestHalf.name,
       bestWin: topWin.win_pct,
       bestWinBy: topWin.name,
-      milestone,
+      milestones,
     };
   });
 })();

@@ -44,7 +44,7 @@ export default function History() {
             <li key={s.year} className="season">
               <div className="season-year">
                 <div className="year">{s.year}</div>
-                {s.milestone && <div className="milestone">{s.milestone}</div>}
+                {s.milestones.map((m) => <div key={m} className="milestone">{m}</div>)}
               </div>
               <div className="season-body">
                 <div className="season-champ">
