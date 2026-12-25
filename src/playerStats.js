@@ -15,6 +15,21 @@ export const list = [
         "third": 1
     },
     {
+        "Fiscal Year": 2027,
+        "Player": "James Ballew",
+        "win_pct": 0.0,
+        "min_half_time_score": 173,
+        "min_2nd_half_score": 175,
+        "min_total_score": 348,
+        "avg_total_score": 348,
+        "games_played": 1,
+        "nation": "United States",
+        "watermark": "USA",
+        "first": 0,
+        "second": 0,
+        "third": 0
+    },
+    {
         "Fiscal Year": 2026,
         "Player": "James Ballew",
         "win_pct": 0.48,
@@ -330,6 +345,21 @@ export const list = [
         "third": 0
     },
     {
+        "Fiscal Year": 2027,
+        "Player": "Kristen Herzog",
+        "win_pct": 0.0,
+        "min_half_time_score": 180,
+        "min_2nd_half_score": 91,
+        "min_total_score": 271,
+        "avg_total_score": 271,
+        "games_played": 1,
+        "nation": "United States",
+        "watermark": "USA",
+        "first": 0,
+        "second": 1,
+        "third": 0
+    },
+    {
         "Fiscal Year": 2026,
         "Player": "Kristen Herzog",
         "win_pct": 0.24,
@@ -401,6 +431,21 @@ export const list = [
         "nation": "United States",
         "watermark": "USA",
         "first": 0,
+        "second": 0,
+        "third": 0
+    },
+    {
+        "Fiscal Year": 2027,
+        "Player": "Dan Herzog",
+        "win_pct": 1.0,
+        "min_half_time_score": 65,
+        "min_2nd_half_score": 195,
+        "min_total_score": 260,
+        "avg_total_score": 260,
+        "games_played": 1,
+        "nation": "United States",
+        "watermark": "USA",
+        "first": 1,
         "second": 0,
         "third": 0
     },
@@ -547,6 +592,21 @@ export const list = [
         "min_2nd_half_score": 258,
         "min_total_score": 498,
         "avg_total_score": 498,
+        "games_played": 1,
+        "nation": "United States",
+        "watermark": "USA",
+        "first": 0,
+        "second": 0,
+        "third": 0
+    },
+    {
+        "Fiscal Year": 2027,
+        "Player": "Dave Herzog",
+        "win_pct": 0.0,
+        "min_half_time_score": 128,
+        "min_2nd_half_score": 257,
+        "min_total_score": 385,
+        "avg_total_score": 385,
         "games_played": 1,
         "nation": "United States",
         "watermark": "USA",
@@ -808,6 +868,21 @@ export const list = [
         "first": 0,
         "second": 0,
         "third": 1
+    },
+    {
+        "Fiscal Year": 2027,
+        "Player": "Aven-itza De Primavera",
+        "win_pct": 0.0,
+        "min_half_time_score": 194,
+        "min_2nd_half_score": 140,
+        "min_total_score": 334,
+        "avg_total_score": 334,
+        "games_played": 1,
+        "nation": "United States",
+        "watermark": "USA",
+        "first": 0,
+        "second": 0,
+        "third": 0
     },
     {
         "Fiscal Year": 2026,
@@ -1167,6 +1242,21 @@ export const list = [
         "watermark": "AUT",
         "first": 0,
         "second": 1,
+        "third": 1
+    },
+    {
+        "Fiscal Year": 2027,
+        "Player": "Jenna Bowdish",
+        "win_pct": 0.0,
+        "min_half_time_score": 127,
+        "min_2nd_half_score": 166,
+        "min_total_score": 293,
+        "avg_total_score": 293,
+        "games_played": 1,
+        "nation": null,
+        "watermark": null,
+        "first": 0,
+        "second": 0,
         "third": 1
     }
 ];
