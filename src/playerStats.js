@@ -1200,6 +1200,21 @@ export const list = [
         "third": 1
     },
     {
+        "Fiscal Year": 2027,
+        "Player": "Jenna Bowdish",
+        "win_pct": 0.0,
+        "min_half_time_score": 127,
+        "min_2nd_half_score": 166,
+        "min_total_score": 293,
+        "avg_total_score": 293,
+        "games_played": 1,
+        "nation": "United States",
+        "watermark": "USA",
+        "first": 0,
+        "second": 0,
+        "third": 1
+    },
+    {
         "Fiscal Year": 2026,
         "Player": "Teresa Henrich",
         "win_pct": 0.16666666666666666,
@@ -1242,21 +1257,6 @@ export const list = [
         "watermark": "AUT",
         "first": 0,
         "second": 1,
-        "third": 1
-    },
-    {
-        "Fiscal Year": 2027,
-        "Player": "Jenna Bowdish",
-        "win_pct": 0.0,
-        "min_half_time_score": 127,
-        "min_2nd_half_score": 166,
-        "min_total_score": 293,
-        "avg_total_score": 293,
-        "games_played": 1,
-        "nation": null,
-        "watermark": null,
-        "first": 0,
-        "second": 0,
         "third": 1
     }
 ];
