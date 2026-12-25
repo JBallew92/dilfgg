@@ -4,7 +4,7 @@ import App from './App';
 import Home from './pages/Home';
 import Standings from './pages/Standings';
 import History from './pages/History';
-import { seasonOf } from './league';
+import { seasonOf, seasons, seasonSummaries } from './league';
 
 function renderAt(path, page) {
   return render(
@@ -53,8 +53,15 @@ test('tapping a player in the phone list shows their stats', () => {
 
 test('history shows the champion card for each season', () => {
   renderAt('/History', <History />);
-  expect(screen.getAllByText(/^(DILF|Provisional) Champion$/).length).toBe(5);
-  expect(document.querySelectorAll('.season-champ .card').length).toBe(5);
+  // One card per season in the stats, so a new season doesn't break the build.
+  expect(screen.getAllByText(/^(DILF|Provisional) Champion$/).length).toBe(seasons.length);
+  expect(document.querySelectorAll('.season-champ .card').length).toBe(seasons.length);
+});
+
+test('only the newest season can be provisional', () => {
+  const provisional = seasonSummaries.filter((s) => s.inProgress);
+  expect(provisional.length).toBeLessThanOrEqual(1);
+  if (provisional.length) expect(provisional[0].year).toBe(seasons[0]);
 });
 
 test('standings show places moved since last season', () => {
